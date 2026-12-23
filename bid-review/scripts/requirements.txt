@@ -1,0 +1,2 @@
+PyMuPDF>=1.22
+python-docx>=0.8.11
